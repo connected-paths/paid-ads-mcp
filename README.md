@@ -1,3 +1,5 @@
+<img src="assets/kanani_logo.png" alt="Kanani" width="240" />
+
 # Kanani Ads
 
 Kanani Ads (formerly Paid Ads MCP) is a hosted, read-only MCP server for Google Ads and LinkedIn Ads. It lets marketers use Claude, ChatGPT and other MCP clients to review paid media performance, get a short briefing on what needs attention, and pull report data into their own templates, without exporting spreadsheets or switching between ad platforms.

@@ -13,5 +13,14 @@
       "url": "https://ads.kanani.uk/mcp",
       "type": "streamable-http"
     }
+  ],
+  "icons": [
+    {
+      "src": "https://raw.githubusercontent.com/connected-paths/paid-ads-mcp/main/assets/kanani_icon.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "256x256"
+      ]
+    }
   ]
 }
