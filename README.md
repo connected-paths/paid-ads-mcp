@@ -1,50 +1,35 @@
-# Paid Ads MCP
+# Kanani Ads
 
-Paid Ads MCP is a hosted MCP server for Google Ads and LinkedIn Ads that lets marketers use ChatGPT, Claude, Cursor, and other MCP-compatible AI clients to analyze paid media performance, generate visual cross-channel reports, review account structure, compare campaigns, surface recommendations, and monitor weekly trends without exporting spreadsheets or switching between ad platforms.
+Kanani Ads (formerly Paid Ads MCP) is a hosted, read-only MCP server for Google Ads and LinkedIn Ads. It lets marketers use Claude, ChatGPT and other MCP clients to review paid media performance, get a short briefing on what needs attention, and pull report data into their own templates, without exporting spreadsheets or switching between ad platforms.
 
 ## What it does
 
-Paid Ads MCP connects AI assistants to live paid media data so marketing teams can:
+- Briefings: a short read of performance, what needs attention and the next step, with supporting evidence on request
+- Report data: one call returns normalised Google Ads and LinkedIn Ads data at account, group, campaign and creative level, for any mix of periods, ready to drop into your own report template
+- Google Ads: account and campaign analysis, search terms, recommendations, keyword ideas and forecasts
+- LinkedIn Ads: campaign analysis, creative comparison, demographics, targeting audits, and video and Document Ad metrics
+- Comparisons only when you ask for them, with the comparison dates stated
 
-- analyze Google Ads and LinkedIn Ads account performance
-- generate combined Google Ads and LinkedIn Ads dashboards with channel tabs
-- review campaign, ad, keyword, and search term performance
-- compare results against the immediately preceding same-length period
-- generate weekly reporting views and account diagnostics
-- inspect trends for spend, impressions, clicks, conversions, and views
-- identify optimization opportunities faster with natural-language workflows
-
-## Who it is for
-
-- performance marketers
-- paid media managers
-- growth teams
-- digital agencies
-- marketing operations teams
+It is read-only: it never changes campaigns, budgets or bids.
 
 ## MCP endpoint
 
-- Hosted endpoint: `https://paidads-mcp.connectedpaths.com/mcp`
-- Transport: `Streamable HTTP`
+- Endpoint: `https://ads.kanani.uk/mcp`
+- Transport: Streamable HTTP
+- Authentication: OAuth through your Kanani account
 
 ## Supported platforms
 
 - Google Ads
 - LinkedIn Ads
 
-## Reporting behavior
-
-For broad report prompts, Paid Ads renders a visual dashboard rather than returning raw data only. Cross-channel dashboards include All channels, Google Ads, and LinkedIn Ads tabs, campaign breakdowns, trend controls, and an executive summary written from a paid-media perspective.
-
-Multi-window reporting uses like-for-like comparison by default: 7 days vs prior 7 days, 30 days vs prior 30 days, and 90 days vs prior 90 days.
-
 ## Authentication and access
 
-Paid Ads MCP is a hosted authenticated server.
+Kanani Ads is a hosted, authenticated server.
 
-- Users sign in through the Connected Paths hosted account flow
-- Ad-platform connections are managed in the Paid Ads account console
-- Access to the hosted product is gated by an active billing entitlement
+- Sign in and manage your account at `https://account.kanani.uk`
+- Connect your Google Ads and LinkedIn Ads accounts there
+- Access needs an active subscription or trial, managed through the same account
 
 More detail:
 
@@ -55,12 +40,12 @@ More detail:
 
 ## Product website
 
-- Website: `https://connectedpaths.com/tools/paid-ads-mcp-server/`
+- `https://kanani.uk/ads/`
 
 ## Support
 
-- Email: `support@connectedpaths.co.uk`
+- `hello@kanani.uk`
 
 ## Repository purpose
 
-This repository is the public docs and manifest surface for the hosted Paid Ads MCP server. It is intended for MCP registries, marketplaces, customers, and evaluators who need a public reference for metadata, setup guidance, and support information.
+This repository is the public docs and manifest for the hosted Kanani Ads server: metadata, setup guidance and support information for MCP registries, customers and evaluators. The server's source is private.

@@ -1,26 +1,26 @@
 # Troubleshooting
 
-## The MCP server shows as unhealthy in a directory
+## The server shows as unhealthy in a directory
 
-Some directories and marketplaces test remote MCP servers without user credentials. Paid Ads MCP is an authenticated hosted server, so unauthenticated probes may show as unhealthy even when the service is operating normally.
+Some directories test remote MCP servers without credentials. Kanani Ads requires sign-in, so those probes can show it as unhealthy while it's working normally.
 
-## I cannot connect my AI client
+## I can't connect my AI client
 
 Check that:
 
-- you are using the correct hosted endpoint: `https://paidads-mcp.connectedpaths.com/mcp`
-- your browser sign-in is complete
-- your billing entitlement is active
-- your Google Ads and/or LinkedIn Ads connections are set up in the account console
+- you're using `https://ads.kanani.uk/mcp` (the old `paidads-mcp.connectedpaths.com` address is retired)
+- you completed the Kanani sign-in when your client asked
+- your subscription or trial is active at `https://account.kanani.uk`
+- your Google Ads and/or LinkedIn Ads accounts are connected there
 
-## I connected, but tools are unavailable
+## I connected, but tools are unavailable or return no data
 
 Possible causes:
 
-- no active billing entitlement
-- provider connection expired or was not completed
-- host client is not using the correct MCP transport
+- no active subscription or trial
+- an ad-platform connection has expired: reconnect it at `https://account.kanani.uk`
+- the client isn't using Streamable HTTP
 
 ## Support
 
-- `support@connectedpaths.co.uk`
+- `hello@kanani.uk`

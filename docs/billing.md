@@ -1,19 +1,16 @@
 # Billing
 
-Paid Ads MCP is a hosted commercial product.
+Kanani Ads is a hosted, paid product.
 
 ## Access model
 
-- Access is tied to an active billing entitlement for the Paid Ads MCP product
-- Billing is managed through the Connected Paths hosted account experience
-- Billing status can affect MCP access for hosted users
+- Access needs an active subscription or trial for Kanani Ads
+- Subscriptions, invoices and payment details are managed at `https://account.kanani.uk` (payments are handled by Paddle)
 
 ## Product scope
 
-Paid Ads MCP billing is separate from other Connected Paths products. A subscription for another product does not grant access to Paid Ads MCP unless explicitly stated by Connected Paths.
+Kanani Ads is billed separately from other Kanani products. A subscription to another product doesn't include Kanani Ads.
 
 ## Support
 
-For billing and account issues:
-
-- `support@connectedpaths.co.uk`
+- `hello@kanani.uk`

@@ -1,25 +1,22 @@
 # Authentication
 
-Paid Ads MCP is a hosted remote MCP server and is not intended for anonymous use.
+Kanani Ads is a hosted remote MCP server and isn't intended for anonymous use.
 
 ## How access works
 
-1. Users sign in through the Connected Paths browser account flow.
-2. Users connect their Google Ads and/or LinkedIn Ads accounts in the hosted account console.
-3. MCP-compatible clients connect to the hosted MCP endpoint after the user has completed authentication and account setup.
+1. Sign in at `https://account.kanani.uk`.
+2. Connect your Google Ads and/or LinkedIn Ads accounts there.
+3. Add the MCP endpoint to your AI client. The client opens a Kanani sign-in to approve the connection.
 
 ## Important notes
 
-- The hosted MCP endpoint requires authenticated access.
-- Some marketplaces and registries may mark the server as unhealthy if they probe the endpoint without credentials.
-- Marketplace health status does not necessarily indicate an outage; it may reflect missing test credentials or unauthenticated health checks.
+- The endpoint requires authenticated access.
+- Directories that probe the endpoint without credentials may show it as unhealthy. That reflects the missing credentials, not an outage.
 
 ## Endpoint
 
-- `https://paidads-mcp.connectedpaths.com/mcp`
+- `https://ads.kanani.uk/mcp`
 
 ## Support
 
-If you need help connecting Paid Ads MCP to a supported AI client, contact:
-
-- `support@connectedpaths.co.uk`
+- `hello@kanani.uk`
