@@ -1,7 +1,7 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.connected-paths/paid-ads",
-  "description": "Kanani Ads: hosted, read-only MCP server for Google Ads and LinkedIn Ads briefings, analysis and report data.",
+  "description": "Kanani Ads: read-only Google Ads and LinkedIn Ads briefings, analysis and report data.",
   "repository": {
     "type": "git",
     "url": "https://github.com/connected-paths/paid-ads-mcp",
@@ -22,5 +22,6 @@
         "256x256"
       ]
     }
-  ]
+  ],
+  "title": "Kanani Ads"
 }
